@@ -1,0 +1,12 @@
+{
+  "name": "Glyph Loom",
+  "short_name": "Glyph Loom",
+  "description": "Turn scenes, text, images and video into glyph art.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#141119",
+  "theme_color": "#141119",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
