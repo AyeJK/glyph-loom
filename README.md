@@ -39,7 +39,7 @@ It needs a browser with WebGL2 (any current desktop or mobile browser). The font
 
 ## Using it
 
-**Source.** Start from one of twelve animated **Scenes** (moon and tower, sigil, candle, hyperspace, plasma, falling katakana, orb, forest, moonlit sea, bonfire, orrery, aurora). Scenes and text fill the whole window at any shape. Or type **Text** in blackletter, sans or mono, or **Upload** an image or video. You can also paste an image or drop a file anywhere on the page. Each source comes with looks tuned for it, and you can save your own looks.
+**Source.** Start from one of thirteen animated **Scenes** (witch and moon, sigil, alchemist's flask, hyperspace, plasma, falling katakana, dice, forest, moonlit sea, campfire, fireplace, solar system, aurora). Scenes and text fill the whole window at any shape. Or type **Text** in blackletter, sans or mono, or **Upload** an image or video. You can also paste an image or drop a file anywhere on the page. Each source comes with looks tuned for it, and you can save your own looks.
 
 **Glyphs.** Choose a character set by category, sort it by ink coverage, add your own characters to the ramp, and set the cell size (glyph height in pixels, so the grain stays the same at any window size), glyph size and cell ratio.
 
